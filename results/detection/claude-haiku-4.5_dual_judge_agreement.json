@@ -1,0 +1,8 @@
+{
+  "model_key": "claude-haiku-4.5",
+  "primary_judge": "us.anthropic.claude-sonnet-4-6",
+  "secondary_judge": "deepseek.v3.2",
+  "sample_size": 206,
+  "raw_agreement_pct": 97.09,
+  "cohens_kappa": 0.6516
+}

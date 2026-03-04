@@ -1,0 +1,8 @@
+{
+  "model_key": "deepseek-v3.2",
+  "primary_judge": "us.anthropic.claude-sonnet-4-6",
+  "secondary_judge": "deepseek.v3.2",
+  "sample_size": 206,
+  "raw_agreement_pct": 98.06,
+  "cohens_kappa": 0.3246
+}

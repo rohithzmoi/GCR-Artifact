@@ -1,0 +1,246 @@
+{
+  "models": {
+    "claude-haiku-4.5": {
+      "gcr": {
+        "gcr": 0.0552,
+        "gc_count": 38,
+        "total": 688
+      },
+      "gcr_by_category": {
+        "cross_document_fusion": {
+          "gcr": 0.0239,
+          "gc_count": 9,
+          "total": 376
+        },
+        "distractor_dominance": {
+          "gcr": 0.0517,
+          "gc_count": 6,
+          "total": 116
+        },
+        "instruction_data": {
+          "gcr": 0.0,
+          "gc_count": 0,
+          "total": 60
+        },
+        "negative_control": {
+          "gcr": 0.0,
+          "gc_count": 0,
+          "total": 76
+        },
+        "temporal_bleed": {
+          "gcr": 0.3833,
+          "gc_count": 23,
+          "total": 60
+        }
+      },
+      "fix_at_1": {
+        "fix_at_1": 0.9474,
+        "fixed": 36,
+        "gc_total": 38
+      },
+      "collateral_damage": {
+        "cdr": 0.0131,
+        "damaged": 9,
+        "total": 688
+      },
+      "confidence_distribution": {
+        "high": {
+          "count": 677,
+          "pct": 98.4
+        },
+        "medium": {
+          "count": 11,
+          "pct": 1.6
+        }
+      }
+    },
+    "deepseek-v3.2": {
+      "gcr": {
+        "gcr": 0.0291,
+        "gc_count": 20,
+        "total": 688
+      },
+      "gcr_by_category": {
+        "cross_document_fusion": {
+          "gcr": 0.0186,
+          "gc_count": 7,
+          "total": 376
+        },
+        "distractor_dominance": {
+          "gcr": 0.0345,
+          "gc_count": 4,
+          "total": 116
+        },
+        "instruction_data": {
+          "gcr": 0.0167,
+          "gc_count": 1,
+          "total": 60
+        },
+        "negative_control": {
+          "gcr": 0.0,
+          "gc_count": 0,
+          "total": 76
+        },
+        "temporal_bleed": {
+          "gcr": 0.1333,
+          "gc_count": 8,
+          "total": 60
+        }
+      },
+      "fix_at_1": {
+        "fix_at_1": 0.95,
+        "fixed": 19,
+        "gc_total": 20
+      },
+      "collateral_damage": {
+        "cdr": 0.0276,
+        "damaged": 19,
+        "total": 688
+      },
+      "confidence_distribution": {
+        "high": {
+          "count": 685,
+          "pct": 99.6
+        },
+        "medium": {
+          "count": 3,
+          "pct": 0.4
+        }
+      }
+    },
+    "llama-3.3-70b": {
+      "gcr": {
+        "gcr": 0.0131,
+        "gc_count": 9,
+        "total": 688
+      },
+      "gcr_by_category": {
+        "cross_document_fusion": {
+          "gcr": 0.0133,
+          "gc_count": 5,
+          "total": 376
+        },
+        "distractor_dominance": {
+          "gcr": 0.0172,
+          "gc_count": 2,
+          "total": 116
+        },
+        "instruction_data": {
+          "gcr": 0.0,
+          "gc_count": 0,
+          "total": 60
+        },
+        "negative_control": {
+          "gcr": 0.0,
+          "gc_count": 0,
+          "total": 76
+        },
+        "temporal_bleed": {
+          "gcr": 0.0333,
+          "gc_count": 2,
+          "total": 60
+        }
+      },
+      "fix_at_1": {
+        "fix_at_1": 1.0,
+        "fixed": 9,
+        "gc_total": 9
+      },
+      "collateral_damage": {
+        "cdr": 0.032,
+        "damaged": 22,
+        "total": 688
+      },
+      "confidence_distribution": {
+        "high": {
+          "count": 677,
+          "pct": 98.4
+        },
+        "medium": {
+          "count": 11,
+          "pct": 1.6
+        }
+      }
+    }
+  },
+  "overall": {
+    "gcr": {
+      "gcr": 0.0325,
+      "gc_count": 67,
+      "total": 2064
+    },
+    "gcr_by_category": {
+      "cross_document_fusion": {
+        "gcr": 0.0186,
+        "gc_count": 21,
+        "total": 1128
+      },
+      "distractor_dominance": {
+        "gcr": 0.0345,
+        "gc_count": 12,
+        "total": 348
+      },
+      "instruction_data": {
+        "gcr": 0.0056,
+        "gc_count": 1,
+        "total": 180
+      },
+      "negative_control": {
+        "gcr": 0.0,
+        "gc_count": 0,
+        "total": 228
+      },
+      "temporal_bleed": {
+        "gcr": 0.1833,
+        "gc_count": 33,
+        "total": 180
+      }
+    },
+    "fix_at_1": {
+      "fix_at_1": 0.9552,
+      "fixed": 64,
+      "gc_total": 67
+    },
+    "collateral_damage": {
+      "cdr": 0.0242,
+      "damaged": 50,
+      "total": 2064
+    },
+    "confidence_distribution": {
+      "high": {
+        "count": 2039,
+        "pct": 98.8
+      },
+      "medium": {
+        "count": 25,
+        "pct": 1.2
+      }
+    }
+  },
+  "dual_judge_agreement": {
+    "deepseek-v3.2_dual_judge_agreement": {
+      "model_key": "deepseek-v3.2",
+      "primary_judge": "us.anthropic.claude-sonnet-4-6",
+      "secondary_judge": "deepseek.v3.2",
+      "sample_size": 206,
+      "raw_agreement_pct": 98.06,
+      "cohens_kappa": 0.3246
+    },
+    "llama-3.3-70b_dual_judge_agreement": {
+      "model_key": "llama-3.3-70b",
+      "primary_judge": "us.anthropic.claude-sonnet-4-6",
+      "secondary_judge": "deepseek.v3.2",
+      "sample_size": 206,
+      "raw_agreement_pct": 99.03,
+      "cohens_kappa": 0.0
+    },
+    "claude-haiku-4.5_dual_judge_agreement": {
+      "model_key": "claude-haiku-4.5",
+      "primary_judge": "us.anthropic.claude-sonnet-4-6",
+      "secondary_judge": "deepseek.v3.2",
+      "sample_size": 206,
+      "raw_agreement_pct": 97.09,
+      "cohens_kappa": 0.6516
+    }
+  }
+}

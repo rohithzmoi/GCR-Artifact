@@ -1,0 +1,8 @@
+{
+  "model_key": "llama-3.3-70b",
+  "primary_judge": "us.anthropic.claude-sonnet-4-6",
+  "secondary_judge": "deepseek.v3.2",
+  "sample_size": 206,
+  "raw_agreement_pct": 99.03,
+  "cohens_kappa": 0.0
+}
